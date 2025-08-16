@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Keydown Logger</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    input {
+      padding: 10px;
+      font-size: 16px;
+      width: 250px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Type in the box below</h2>
+  <input type="text" id="key-input" placeholder="Start typing...">
+  <p>Open your browser console to see the logged keys.</p>
+
+  <script>
+    const inputField = document.getElementById('key-input');
+
+    inputField.addEventListener('keydown', function(event) {
+      console.log('Key pressed:', event.key);
+    });
+  </script>
+
+</body>
+</html>

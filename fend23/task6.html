@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Log Event Target</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Click the button to log event target</h2>
+  <button id="target-btn">Click Me</button>
+
+  <script>
+    const button = document.getElementById('target-btn');
+
+    button.addEventListener('click', function(event) {
+      console.log('Event target:', event.target);
+      // Optional: log tag name or text
+      console.log('Tag:', event.target.tagName);
+      console.log('Text:', event.target.textContent);
+    });
+  </script>
+
+</body>
+</html>

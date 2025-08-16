@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Click Event Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    h1 {
+      color: #333;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="main-heading">Hello, Sruthi!</h1>
+  <button id="change-text-btn">Click Me</button>
+
+  <script>
+    // Select the button and heading
+    const button = document.getElementById('change-text-btn');
+    const heading = document.getElementById('main-heading');
+
+    // Add click event listener
+    button.addEventListener('click', function() {
+      heading.textContent = 'You clicked the button!';
+    });
+  </script>
+
+</body>
+</html>

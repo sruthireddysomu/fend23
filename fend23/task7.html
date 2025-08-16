@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prevent Default Link Behavior</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    a {
+      font-size: 18px;
+      color: #007BFF;
+      text-decoration: none;
+      padding: 10px 20px;
+      border: 2px solid #007BFF;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    a:hover {
+      background-color: #007BFF;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Click the link below</h2>
+  <a href="https://example.com" id="custom-link">Go to Example.com</a>
+
+  <script>
+    const link = document.getElementById('custom-link');
+
+    link.addEventListener('click', function(event) {
+      event.preventDefault(); // Stop the default navigation
+      console.log('Link Clicked');
+    });
+  </script>
+
+</body>
+</html>

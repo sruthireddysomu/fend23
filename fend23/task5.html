@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Log Event Type</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Click the button to log event type</h2>
+  <button id="log-btn">Click Me</button>
+
+  <script>
+    const button = document.getElementById('log-btn');
+
+    button.addEventListener('click', function(event) {
+      console.log('Event type:', event.type); // Logs "click"
+    });
+  </script>
+
+</body>
+</html>

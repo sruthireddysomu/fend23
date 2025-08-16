@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Remove Event Listener After One Click</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #ff5722;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e64a19;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Click the button once</h2>
+  <button id="one-time-btn">Click Me</button>
+
+  <script>
+    const button = document.getElementById('one-time-btn');
+
+    function handleClick() {
+      console.log('Button clicked!');
+      // Remove the event listener after it runs once
+      button.removeEventListener('click', handleClick);
+    }
+
+    button.addEventListener('click', handleClick);
+  </script>
+
+</body>
+</html>
